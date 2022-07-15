@@ -17,7 +17,7 @@ Under normal circumstances this process should not interfere with your HomeKit s
 
 ## Install custom version
 
-1. Uninstall the already installed plugin version: `sudo npm uninstall -g homebridge-eufy-plugin` (You need root permissions for this)
+1. Uninstall the already installed plugin version: `sudo npm uninstall -g homebridge-eufy-security` (You need root permissions for this)
 2. Somewhere (most likely the home-dir) on the system create a new folder `homebridge-eufy-security` and change into this new directory. The naming is important so please stick with it.
 3. git clone the custom branch (most likely you got a branch name from me) with
 
@@ -37,7 +37,7 @@ Now when you get back to the Homebridge UI and go to `Plugins` you should see th
 
 Rewind to the normal version is just as easy:
 
-1. First uninstall the plugin like before: `sudo npm uninstall -g homebridge-eufy-plugin`
+1. First uninstall the plugin like before: `sudo npm uninstall -g homebridge-eufy-security`
 2. Now you can install the official plugin again via the Homebridge UI or on the terminal: `sudo npm install -g homebridge-eufy-security@latest`
 
 
