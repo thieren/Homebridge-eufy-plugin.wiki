@@ -14,6 +14,7 @@ Under normal circumstances this process should not interfere with your HomeKit s
 * You need terminal (ssh) access to the machine that's running homebridge.
 * You should have ´git´ installed, since it makes the process much easier.
 * `npm` and `node` have to be installed (which is most likely the case, since you're running homebridge)
+* hombridge itself has to be installed via `npm` (e.g. `sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x`) the method via `apt` seems to not work at the moment
 
 ## Install custom version
 
@@ -32,6 +33,12 @@ Under normal circumstances this process should not interfere with your HomeKit s
 8. Lastly to install this to homebridge you'll have to run `sudo npm install -g .` (again mind the `.`)
 
 Now when you get back to the Homebridge UI and go to `Plugins` you should see the 'new' custom eufy plugin. Since you likely had already set up some config, it should work out of the box. Just restart the homebridge service once and we can get to debug your issue.
+
+## Update custom branch
+
+If I updated the branch you can add the changes by going into the directory of the custom branch and run:
+
+`git pull && git submodule update`
 
 ## Get back to normal version
 
