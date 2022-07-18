@@ -40,6 +40,8 @@ If I updated the branch you can add the changes by going into the directory of t
 
 `git pull && git submodule update`
 
+After this you will have to rebuild the plugin and library. So please repeat steps 4. - 7. from the installation section.
+
 ## Get back to normal version
 
 Rewind to the normal version is just as easy:
